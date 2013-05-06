@@ -1,9 +1,10 @@
+* the test protocol
+
 The tests communicate with your game through standard i/o. 
 
 To make this happen, you will need to create a very simple interactive prompt that allows the test to issue commands.
 
-| cmd | meaning | notes |
-+---+-------+---------------+
+| *cmd* | *meaning* | *notes* |
 | q | quit  | quit the loop |
 | p | print | print the state of the board |
 | g | given | as in: /given the following data.../|
@@ -41,11 +42,12 @@ The =.= character is meant to indicate an empty square, and the letters represen
 
 The color codes are:
 
-| . | /empty/ |
-| m | magenta | 
-| c | cyan   |
-| b | blue   |
-| r | red    |
-| g | green  |
-| y | yellow |
-| o | orange |
+| *char* | *meaning* | *tetramino* |
+| . | /empty/ | n/a |
+| m | magenta | T |
+| c | cyan   | I |
+| b | blue   | J | 
+| r | red    | Z (or N) | 
+| g | green  | S |
+| y | yellow | O |
+| o | orange | L |
