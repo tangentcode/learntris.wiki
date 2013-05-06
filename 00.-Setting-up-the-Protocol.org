@@ -36,3 +36,16 @@ This command will be followed by 22 lines, each containing 10 space-separated ch
 :. . . m . . . r r .
 :. . . m m . r r y y
 :. . . m c c c c y y
+
+The =.= character is meant to indicate an empty square, and the letters represent colors.
+
+The color codes are:
+
+| . | /empty/ |
+| m | magenta | 
+| c | cyan   |
+| b | blue   |
+| r | red    |
+| g | green  |
+| y | yellow |
+| o | orange |
