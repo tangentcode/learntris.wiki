@@ -1,0 +1,38 @@
+The tests communicate with your game through standard i/o. 
+
+To make this happen, you will need to create a very simple interactive prompt that allows the test to issue commands.
+
+| cmd | meaning | notes |
++---+-------+---------------+
+| q | quit  | quit the loop |
+| p | print | print the state of the board |
+| g | given | as in: /given the following data.../|
+
+* q / quit
+
+* p / print
+
+* g / given
+This command will be followed by 22 lines, each containing 10 space-separated characters. For example:
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . m m m . . . . .
+: . . . m . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
+: . . . . . . . . . .
