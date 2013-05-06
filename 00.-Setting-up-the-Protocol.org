@@ -33,6 +33,6 @@ This command will be followed by 22 lines, each containing 10 space-separated ch
 :. . . . . . . . . .
 :. . . . . . . . . .
 :. . . . . . . . . .
-:. . . . . . . r r .
-:. . m m m . r r y y
+:. . . m . . . r r .
+:. . . m m . r r y y
 :. . . m c c c c y y
