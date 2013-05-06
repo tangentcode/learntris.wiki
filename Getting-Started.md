@@ -1,4 +1,4 @@
-To work through LearnTris, you will need:
+To work through learntris, you will need:
 
 * a compiler and interpreter for your language.
 * python 2.7x for running the tests
