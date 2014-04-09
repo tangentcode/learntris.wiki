@@ -15,28 +15,28 @@ The ~p~ and ~g~ commands deal with 2d arrays of characters, which you will need 
 
 Here is an example of what the format looks like:
 
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . . . . . . . .
-:. . . m . . . r r .
-:. . . m m . r r y y
-:. . . m c c c c y y
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . . . . . . . .
+    :. . . m . . . r r .
+    :. . . m m . r r y y
+    :. . . m c c c c y y
 
 The 22 lines correspond to the official Tetris matrix. (The official size is 10 \times 20. The Tetriminos spawn in the extra 2 lines at the top.)
 
