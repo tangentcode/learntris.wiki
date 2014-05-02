@@ -1,7 +1,7 @@
 To work through learntris, you will need:
 
 * a compiler and interpreter for your language.
-* python 2.7x for running the tests ( python3 doesn't work yet, at least on windows :/ )
+* a recent version of python (2.7.x or 3.x) for running the tests
 
 # Running the tests
 
