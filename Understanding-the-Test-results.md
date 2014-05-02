@@ -5,7 +5,7 @@ Let's assume you have created the following partial implementation of leartris i
 
 On windows, you can now test it with the command:
 
-    c:\learntris> c:\python27\python testris.py c:\python2.exe learntris.py
+    c:\learntris> c:\python27\python testris.py c:\python.exe learntris.py
 
 It should produce the following message. (You will probably need to scroll up in the console to see it all, or pipe the results through a paging program such as `less` or `more`):
 
