@@ -1,4 +1,4 @@
-Let's assume you have created the following partial implementation of leartris in python, and saved it in a file called `learntris.py`:
+Let's assume you have created the following partial implementation of learntris in python, and saved it in a file called `learntris.py`:
 
     # learntris.py version 0.1
     pass
