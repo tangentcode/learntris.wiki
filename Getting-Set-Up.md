@@ -37,6 +37,10 @@ Since your implementation isn't named `learntris.exe`, you need to tell `testris
 
     c:\learntris>  c:\python27\python.exe testris.py c:\python27\python.exe learntris.py
 
+On Linux you simply use:
+
+    $ ./testris.py --shell ./learntris.py
+
 The first test should pass, the second test should fail, and your job is now to get them both working. :)
 
 
