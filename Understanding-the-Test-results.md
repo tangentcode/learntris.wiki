@@ -208,7 +208,7 @@ The results of each test are still independent though, because `testris.py` laun
 
 Anyway, this time around, the problem isn't that we're missing lines, but that we have too many. The report here is saying that the expected output should be empty, but that it saw the line `hello world`. The minus sign indicates that this line should be removed.
 
-# getting the tests to pass
+# Getting the tests to pass
 
 Learntris is not a tutorial, but a challenge. This page was intended to help you run the tests and understand the feedback they produce, but the rest is up to you.
 
