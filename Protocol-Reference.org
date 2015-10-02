@@ -1,6 +1,6 @@
 (This page is mostly incomplete and may be inaccurate. See [[https://github.com/LearnProgramming/learntris/blob/master/testplan.org][testplan.org]] (or just run the tests) for definitive examples on how each command should behave.)
 
-* the test protocol
+* The test protocol
 
 The tests communicate with your game through standard i/o. 
 
